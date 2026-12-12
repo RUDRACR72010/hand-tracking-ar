@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+hand_landmarker.task
+screenshots/
+workspace_phase16.json
+.vscode/
